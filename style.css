@@ -1,0 +1,21 @@
+body{
+    background-color: gray;
+    margin-left: 300px;
+    margin-right: 400px;
+}
+
+.Apollo{
+ margin-top: 200px;
+}
+
+.left{
+    float: left;
+}
+
+.right{
+    float: right;
+}
+
+#Vostok{
+    float: right;
+}
